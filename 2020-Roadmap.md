@@ -8,7 +8,7 @@
 
 ## version 2
 * Potentially create a `refs` `WeakMap` to store `data-ref` and `data-ref-array` elements
-* * This could organize the components better.
+* * This could organize the components better and automate garbage collection
 
 * Potentially add `data-if` and `data-show`/`data-hide`
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
