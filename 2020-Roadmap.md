@@ -19,17 +19,7 @@
 * * Alternatively, I could create a `useHook` module to bring in, in a similar way to React
 
 ```js
-propWatch(){
-  return {
-    name: {
-      post(){
-        // my update
-      }
-    }
-  }
-}
-
-stateWatch(){
+watch(){
   return {
     count: {
       pre(){
