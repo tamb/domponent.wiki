@@ -42,6 +42,7 @@ stateWatch(){
   }
 }
 ```
+* * I could also add `computed` to it.  Like in Vue
 
 * Potentially add `data-if` and `data-show`/`data-hide`
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
