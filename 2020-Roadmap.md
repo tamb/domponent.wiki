@@ -10,6 +10,9 @@
 * Potentially create a `refs` `WeakMap` to store `data-ref` and `data-ref-array` elements
 * * This could organize the components better and automate garbage collection
 
+* Investigate element attribute binding
+* * maybe through a directive like `data-attr-bind='{"class": "|state.field:classname|"}'`
+
 * Potentially add `data-if` and `data-show`/`data-hide`
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
 * * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
