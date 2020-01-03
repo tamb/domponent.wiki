@@ -13,6 +13,11 @@
 * Investigate element attribute binding
 * * maybe through a directive like `data-attr-bind='{"class": "|state.field:classname|"}'`
 
+* An alternative to attribute binding would be individual watchers for props and state fields
+* * Perhaps create a `watch` function that does a `pre` and `post` function per `prop` or `state` field.
+* * A watch would fire for that individual field.  So you could keep your rerendering logic around that field more organized as opposed to everything in `stateDidUpdate`
+* * Alternatively, I could create a `useHook` module to bring in, in a similar way to React
+
 * Potentially add `data-if` and `data-show`/`data-hide`
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
 * * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
