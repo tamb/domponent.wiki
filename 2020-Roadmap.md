@@ -18,6 +18,31 @@
 * * A watch would fire for that individual field.  So you could keep your rerendering logic around that field more organized as opposed to everything in `stateDidUpdate`
 * * Alternatively, I could create a `useHook` module to bring in, in a similar way to React
 
+```js
+propWatch(){
+  return {
+    name: {
+      post(){
+        // my update
+      }
+    }
+  }
+}
+
+stateWatch(){
+  return {
+    count: {
+      pre(){
+        // my update
+      },
+      post(){
+        // my update
+      }
+    }
+  }
+}
+```
+
 * Potentially add `data-if` and `data-show`/`data-hide`
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
 * * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
