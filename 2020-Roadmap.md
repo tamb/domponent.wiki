@@ -6,6 +6,11 @@
 * Will be adding much needed integration tests ✔️ 
 * * As it stands, the library does not have enough integration tests.  They're a pain to write, but I'll do them.
 
+* More doc examples!
+* * Mustache
+* * ASP
+* * Twig
+
 ## version 2
 * Potentially create a `$refs` `Object` to store `data-ref` and `data-ref-array` elements
 * * This could organize the components better and automate garbage collection
