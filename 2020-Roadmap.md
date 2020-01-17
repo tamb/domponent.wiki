@@ -3,7 +3,7 @@
 * Will be adding custom syntax to v1!
 * * This way you can use whatever you like to represent event-handling, props, etc.  This should remove some cases where the syntax of Domponent may collide with a template language.
 
-* Will be adding much needed integration tests
+* Will be adding much needed integration tests ✔️ 
 * * As it stands, the library does not have enough integration tests.  They're a pain to write, but I'll do them.
 
 ## version 2
