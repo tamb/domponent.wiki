@@ -47,4 +47,4 @@ watch(){
 * * Either add `data-html` tag to allow `props` and `state` to render HTML.
 * * Or add option binding value `data-bind="state:Counter.count,html"`
 
-*Add additional exponent method to parse a section of html and create a new component and method to bind more to current component.  This will aid in adding html dynamically that needs domponent functionality 
+* Add additional exponent method to parse a section of html and create a new component and method to bind more to current component.  This will aid in adding html dynamically that needs domponent functionality 
