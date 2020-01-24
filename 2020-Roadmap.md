@@ -43,4 +43,6 @@ watch(){
 * * `data-if` would remove sections of the component from the DOM depending on component state/props
 * * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
 
-* Add `data-html` tag to allow `props` and `state` to render HTML.
+* allow `state` and `props` binding to render HTML
+* * Either add `data-html` tag to allow `props` and `state` to render HTML.
+* * Or add option binding value `data-bind="state:Counter.count,html"` 
