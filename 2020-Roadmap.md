@@ -12,17 +12,17 @@
 * * Twig
 
 ## version 2
-* Potentially create a `$refs` `Object` to store `data-ref` and `data-ref-array` elements
+* Potentially create a `$refs` `Object` to store `data-ref` and `data-ref-array` elements ✔️ 
 * * This could organize the components better and automate garbage collection
 
 * ~~Investigate element attribute binding~~
 * * ~~maybe through a directive like `data-attr-bind='{"class": "|state.field:classname|"}'`~~
 
-* An alternative to attribute binding would be individual watchers for props and state fields
-* * Perhaps create a `watch` function that does a `pre` and `post` function per `prop` or `state` field.
+* An alternative to attribute binding would be individual watchers for props and state fields ✔️ 
+* * Perhaps create a `watch` function that does a `pre` and `post` function per ~~`prop` or~~ `state` field.
 * * A watch would fire for that individual field.  So you could keep your rerendering logic around that field more organized as opposed to everything in `stateDidUpdate`
 * * ~~Alternatively, I could create a `useHook` module to bring in, in a similar way to React~~
-
+✔️ 
 ```js
 watch(){
   return {
