@@ -51,3 +51,4 @@ watch(){
 
 ### Add additional exponent method to parse a section of html and create a new component and method to bind more to current component.  This will aid in adding html dynamically that needs domponent functionality 
 * `addHTML` and `removeHTML` could be methods to which accept a `container` element and wire up all the event listeners and new components within that region. 
+* alter current component utilities to allow for a dynamic root element.  This should promote reuse of utilities
