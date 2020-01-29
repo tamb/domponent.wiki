@@ -20,7 +20,7 @@
 
 ### An alternative to attribute binding would be individual watchers for props and state fields ✔️ 
 * Perhaps create a `watch` function that does a `pre` and `post` function per ~~`prop` or~~ `state` field. ✔️ 
-* A watch would fire for that individual field.  So you could keep your rerendering logic around that field more organized as opposed to everything in `stateDidUpdate`
+* A watch would fire for that individual field.  So you could keep your rerendering logic around that field more organized as opposed to everything in `stateDidUpdate` ✔️ 
 * ~~Alternatively, I could create a `useHook` module to bring in, in a similar way to React~~
 ```js
 watch(){
