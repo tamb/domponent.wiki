@@ -44,8 +44,10 @@ watch(){
 * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
 
 ### allow `state` and `props` binding to render HTML
-* Either add `data-html` tag to allow `props` and `state` to render HTML.
-* Or add option binding value `data-bind="state:Counter.count,html"`
+* potentially add `data-html` tag to allow `props` and `state` to render HTML.
+* potentially add option binding value `data-bind="state:Counter.count,html"`
+* potentially allow state and props fields to be flagged in constructor
+* WHAT IS THE MOST SECURE WAY TO DO THIS?
 
 ### Add additional exponent method to parse a section of html and create a new component and method to bind more to current component.  This will aid in adding html dynamically that needs domponent functionality 
 * `addHTML` and `removeHTML` could be methods to which accept a `container` element and wire up all the event listeners and new components within that region. 
