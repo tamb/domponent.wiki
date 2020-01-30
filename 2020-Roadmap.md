@@ -48,6 +48,11 @@ watch(){
 * potentially add option binding value `data-bind="state:Counter.count,html"`
 * potentially allow state and props fields to be flagged in constructor
 * WHAT IS THE MOST SECURE WAY TO DO THIS?
+3rd argument to `setState`?
+```js
+this.setState({}, cb, true|[])
+```
+array is string of field names to render `innerHTML` for during that particular `setState`.  If set to `true` all fields will set `innerHTML` 
 
 ### Add additional exponent method to parse a section of html and create a new component and method to bind more to current component.  This will aid in adding html dynamically that needs domponent functionality 
 * `addHTML` and `removeHTML` could be methods to which accept a `container` element and wire up all the event listeners and new components within that region. 
