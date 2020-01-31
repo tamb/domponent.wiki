@@ -39,7 +39,7 @@ watch(){
 * ~~I could also add `computed` to it.  Like in Vue~~
 * _NEED TO ADD FOR `props` AS WELL_ ✔️ 
 
-### Potentially add `data-if` and `data-show`/`data-hide`
+### Potentially add `data-if` and `data-show`/`data-hide` ❌ 
 * `data-if` would remove sections of the component from the DOM depending on component state/props
 * `data-show` and `data-hide` would add a conditional class to the DOM element depending on state/props
 
